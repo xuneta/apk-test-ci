@@ -19,7 +19,9 @@ jobs:
           heap-size: 1024M
           emulator-options: -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect
           script: |
-            adb install -r -g app.apk > install.log 2>&1; echo "install exit: $?" >> install.log
+            set +e
+            echo start > install.log
+            adb install -r -g app.apk >> install.log 2>&1; echo "install exit: $?" >> install.log
             adb shell monkey -p com.arman.pes27 -c android.intent.category.LAUNCHER 1 || true
             sleep 45
             adb exec-out screencap -p > shot1.png || true
