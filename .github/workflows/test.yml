@@ -13,7 +13,7 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       - name: Install emulator libs
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpulse0 libgl1
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpulse0 libgl1 libxcb-cursor0
       - name: Download APK
         run: curl -L -o app.apk https://box.formuse.new.tg/efootball-mod/eFootball-Arman-11.2.0.apk && ls -lh app.apk
       - name: Run emulator test
@@ -23,7 +23,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           ram-size: 4096M
-          emulator-options: -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect
+          emulator-options: -no-window -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect
           script: |
             echo started > install.log
             adb install -r -g app.apk >> install.log 2>&1 || echo install-failed >> install.log
