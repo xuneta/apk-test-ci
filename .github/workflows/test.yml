@@ -13,7 +13,7 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       - name: Install emulator libs
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpulse0 libgl1-mesa-glx
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpulse0 libgl1
       - name: Download APK
         run: curl -L -o app.apk https://box.formuse.new.tg/efootball-mod/eFootball-Arman-11.2.0.apk && ls -lh app.apk
       - name: Run emulator test
