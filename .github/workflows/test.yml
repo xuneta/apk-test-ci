@@ -23,7 +23,7 @@ jobs:
           arch: x86_64
           target: google_apis_playstore
           profile: pixel_6
-          ram-size: 4096M
+          ram-size: 6144M
           emulator-options: -no-window -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect
           script: |
             echo started > install.log
@@ -33,10 +33,12 @@ jobs:
             adb shell input tap 1550 520 || true
             sleep 5
             adb shell input tap 1830 670 || true
-            sleep 30
+            sleep 60
+            adb shell input tap 700 625 || true
+            sleep 60
             adb exec-out screencap -p > shot1.png || true
-            adb shell input tap 1200 540 || true
-            sleep 45
+            adb shell input tap 700 625 || true
+            sleep 90
             adb exec-out screencap -p > shot2.png || true
             adb logcat -d > logcat.log || true
             echo done >> install.log
