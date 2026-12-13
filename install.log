@@ -15,5 +15,5 @@ args: [-p, com.arman.pes27, -c, android.intent.category.LAUNCHER, 1]
 data="com.arman.pes27"
 data="android.intent.category.LAUNCHER"
 Events injected: 1
-## Network stats: elapsed time=647ms (0ms mobile, 0ms wifi, 647ms not connected)
+## Network stats: elapsed time=58ms (0ms mobile, 0ms wifi, 58ms not connected)
 done
