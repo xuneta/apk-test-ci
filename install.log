@@ -1,0 +1,20 @@
+started
+Performing Streamed Install
+adb: failed to install app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+install-failed
+  bash arg: -p
+  bash arg: com.arman.pes27
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.arman.pes27, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.arman.pes27"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.arman.pes27"
+data="android.intent.category.LAUNCHER"
+** No activities found to run, monkey aborted.
+done
